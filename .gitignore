@@ -1,0 +1,19 @@
+# Python environments and local packages
+.deps/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Working frames, render passes and distribution files
+/work/
+/output/*
+!/output/Cover.png
+
+# Local IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
