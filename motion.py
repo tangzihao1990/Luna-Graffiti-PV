@@ -12,6 +12,7 @@ import moderngl as gl
 import imageio_ffmpeg
 FF=imageio_ffmpeg.get_ffmpeg_exe()
 FPS=30
+combat='--original' not in sys.argv
 W,H=(1920,1080) if '--draft' not in sys.argv else (960,540)
 R=16/9
 X=R/2
@@ -197,7 +198,10 @@ def frame(f):
     prog['beat'].value=bt
     post=[0.,.00035,1.,0.]
     origin=[.5,.5];shake=0.
-    timeline(bt)
+    if combat and 11.5<=bt<32:
+        battle_cut(bt)
+    else:
+        timeline(bt)
     display.use()
     ctx.disable(gl.BLEND)
     surface.build_mipmaps(0,6)
@@ -223,6 +227,11 @@ def render():
         cmd[-1]=target
         cmd[cmd.index('-crf')+1]='20'
         cmd[cmd.index('-preset'):cmd.index('-preset')]=['-maxrate','7250k','-bufsize','13000k']
+    if combat:
+        cmd[cmd.index('output/Orbital_Ink.wav')]='output/Orbital_Ink_Battle_NoHits.wav'
+        cmd[cmd.index('-metadata')+1]='title=涂鸦法则 | 露娜·终焉 · 月轮战斗版 · 无打击音效'
+        target=target.replace('proof.mp4','battle-nohits-proof.mp4').replace('Graffiti_Code','Graffiti_Code_Battle_NoHits')
+        cmd[-1]=target
     start=time.time()
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as enc:
         for f in range(768):
@@ -231,4 +240,5 @@ def render():
     if enc.returncode:raise RuntimeError('FFmpeg '+str(enc.returncode))
     print('Done',target,time.time()-start,flush=True)
 exec(Path('cuts.py').read_text(encoding='utf8'))
+if combat:exec(Path('battle.py').read_text(encoding='utf8'))
 if __name__=='__main__':render()

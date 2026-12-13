@@ -7,6 +7,7 @@ sys.path.insert(0,'.deps')
 import numpy as np
 import scipy.signal as dsp
 rng=np.random.default_rng(8762)
+combat='--original' not in sys.argv
 S=48000
 B=.4
 N=round(S*B*64)
@@ -148,13 +149,14 @@ for bar,root in [(16,30),(20,28),(24,26),(28,25),(40,26),(44,28),(48,30),(52,33)
             if bar in [24,40] and off>7:continue
             lead(bar+off,key,d,.146 if second else .125,-.17 if i in (0,2,6) else .04)
             if second:bell(bar+off,key+12,.056,7,(-1)**i*.6)
-# Wheels, wind, and three close passes
+# Wind and close passes. Always advance the original noise sequence so the
+# instrumentation on either side of the replacement stays sample accurate.
 for b,d,amp in [(15.88,1.12,.23),(19.86,.71,.22),(22.06,.5,.18),(23.88,.88,.24),(27.05,.55,.21),(30,.69,.17),(35.9,.76,.22),(39.96,.92,.21),(43.02,.85,.25),(47.8,.95,.31),(55.9,.66,.21)]:
     whoosh(b,d,amp)
 for start,d in [(12,.87),(16,2.1),(21.99,.53),(27.1,1.18)]:
     t=tm(d)
     y=filt(noise(t),[172,2350],"bandpass")+.25*sine(glide(135+160*t/d+5*sine(35*t)))
-    put(E,start,y*.093*gate(t,d,.033,.18),-.26)
+    if not combat:put(E,start,y*.093*gate(t,d,.033,.18),-.26)
 # Middle break / lens spray / signature
 hit(32,.94);kick(32);stab(32,30,1.55)
 pad(32,[42,49,57,64],3.3,.049);pad(36,[37,44,53,59],3.65,.043)
@@ -174,6 +176,27 @@ for b,m in [(56,78),(56.74,81),(57.5,85),(58.52,88),(59.53,85),(60,78)]:
     bell(b,m,.12,3.3)
 kick(60,.55);hit(60,.4)
 whoosh(62.72,.47,.125,448)
+if combat:
+    def chime(b,n,pan,g=.16):
+        t=tm(.5);x=t*freq(n)
+        y=(sine(x)+.38*sine(2.01*x)+.15*sine(3.99*x))*np.exp(-11*t)
+        put(E,b,y*g*gate(t,.5,.0012),pan)
+    chime(12,85,.38);chime(13.5,90,.26)
+    for j in range(3):
+        chime(14.35+j*.36,66+j*5,.53-.22*j,.104)
+    rise(14.42,16,.126)
+    def air(end,beats,direction,g):
+        # Only the crescent's movement is audible. End before contact.
+        t=tm(beats*B);u=t/t[-1]
+        env=np.sin(pi*u)**1.6*u
+        y=filt(noise(t),[390,5900],'bandpass')+.66*filt(noise(t),[180,1230],'bandpass')
+        for p in (-1,1):
+            put(E,end-beats,g*env*y*np.sqrt(.5+.48*direction*p*(2*u-1)),p)
+    air(17.94,.56,1,.48);air(18.94,.64,1,.51)
+    click(21.72,2760,.185)
+    air(22.69,.74,-1,.51);air(23.2,.38,-1,.34)
+    rise(24,25.5,.162);air(25.66,.46,-1,.44)
+    for side in (-1,1):air(27.87,1.37,side,.51)
 # stereo delays, early reflections, low band ducking
 wet=np.zeros_like(A)
 for i,(d,v) in enumerate([(.188,.113),(.3,.247),(.45,.115),(.6,.096),(.9,.069),(1.2,.039)]):
@@ -191,5 +214,5 @@ mix=filt(mix,29,'highpass')
 mix=(mix+.13*filt(mix,5300,"highpass"))*gate(np.arange(N)/S,N/S,.004,.53)[:,None]
 mix=.694*np.tanh(mix*1.38)
 print('rms dB',20*np.log10(np.mean(mix**2)**.5),'peak',np.max(abs(mix)))
-with wave.open('output/Orbital_Ink.wav','wb') as ob:
+with wave.open('output/Orbital_Ink_Battle_NoHits.wav' if combat else 'output/Orbital_Ink.wav','wb') as ob:
     ob.setparams((2,2,S,N,'NONE',''));ob.writeframes(np.rint(mix*32767).astype('<i2').tobytes())

@@ -1,0 +1,67 @@
+# 《涂鸦法则》月轮战斗版新增分镜
+
+以下八张素材由内置 ImageGen 生成。每节保留了所用参考及当时的完整提示词。实际构图、透明边缘与指定的像素位置会有差别，最终动作和画面以 `battle.py` 的编排为准。
+
+## [指尖蓄力](assets/summon.png)
+
+输入参考为用户提供的结算截图及 [hero.png](assets/hero.png)。
+
+```text
+Use case: illustration-story. Input 1 is the user's original screenshot for character identity, input 2 is the approved hero cel of this very film whose art style, lighting, face, hair and costume you must exactly match. The character is Luna: Oblivion (露娜·终焉) Graffiti Code in an anime music video. Slim, aloof, commanding, delicate face, narrowed crimson ruby eyes, straight white bangs, two long snow-white high ponytails with thin acid yellow streaks, black cap with circular splattered neon yellow smiley, black lime headphones with pointy fins, black buckle choker, chartreuse sports top with straps, oversized deep indigo off-shoulder jacket with graffiti patches, fitted black shorts, one black and one white cyborg legging, chunky dark boots, right hand black fingerless glove left hand bare. Sharp premium 2D theatrical anime, clean cel ink contours and dramatic large angular shadows, cyan and purple rim light, acid-yellow accents. Preserve all details and proportions from image 2. NO text, UI, watermarks, letters, no numbers. Calm cold power. A single gorgeous 16:9 landscape ultra tight anime insert of her BLACK FINGERLESS GLOVED HAND from below, index and middle fingers elegantly raised and spread towards top right of frame with a tiny luminous yellow-green four-pointed sparkling star levitating above index fingertip near center. Lower left a cropped sleeve with yellow graffiti patch, only the hand and cuff, visible crisp glove seams and polished black nails, a few glowing cyan squares shooting up. In soft-focus background a dark violet blurred concrete underpass at midnight, luminous bokeh, no face visible. Telekinetic magic snap. It will be used as a very short atmospheric shot. Beautiful clean anatomy. No interface no text, one full bleed frame, dramatic tight perspective.
+```
+
+## [高架桥下的战斗场景](assets/arena.png)
+
+输入参考为[hero.png](assets/hero.png)。
+
+```text
+Use case: illustration-story. Wide 16:9 FRONTAL symmetrical ANIME cinematography perspective plate matching the attached hero art but NO CHARACTERS AT ALL. An EMPTY rooftop battleground on a gigantic abandoned cyberpunk elevated expressway underpass at night, wet dark reflective asphalt with luminous painted arrows and lane markings leading to the bright cyan horizon in the center, silhouettes of enormous industrial supports framing the outer edges with broad patches of chartreuse smiley graffiti and colorful purple lime checkerboard murals. Deep ink shadows, distant magenta-lit skyscrapers, dark indigo overhead concrete bridge on the top, diagonal patches from neon street lights, receding away from us to the middle vanishing point at x50% y55%. Low camera, subtle reflections of lights on the ground, clean and bright glancing cyan rim lighting from the sides, beautiful textured Japanese cinematic 2D anime background illustration, extremely cohesive, far field night-time. Entire central area must have plenty of empty MID-DARK space to add figure in post. No people, no cars, no props, no flying machines, no crescents, no text, no UI. Image for style only.
+```
+
+## [浮游机械](assets/drone.png)
+
+输入参考为[hero.png](assets/hero.png)。
+
+```text
+Use case: illustration-story. An enemy sci-fi floating ARCADE DRONE isolated on a perfectly transparent background, to appear opposite this music video's heroine (attached reference ONLY for style). Draw just one single sinister futuristic spiky mechanical unmanned drone in sharp hard-ink cel shaded anime style matching the energy of attached image. A very bold readable distinct dark silhouette like a hovering angular faceted obsidian orb in interlocking broken white ceramic armor with two sharp asymmetrical triangular fins flaring back. Dramatic hot vermilion RED glowing oversized cyclops camera-eye in the middle, subtle magenta tracer accents, jet black shadows, bright cold blue rim highlights. Turn it slightly toward camera-left as if hurtling at us. Suggest a corrupted data virus. Non-humanoid. NO person, no text, watermark, no background, no weapons, no arms, no legs, no shadow or glow spilling outside silhouette. One single connected mechanical being. Entirely in frame with transparent margins. Square canvas.
+```
+
+## [四格挥臂动作](assets/cast.png)
+
+输入参考为用户提供的结算截图及 [hero.png](assets/hero.png)。
+
+```text
+Use case: illustration-story. Input 1 is the user's original screenshot for character identity, input 2 is the approved hero cel of this very film whose art style, lighting, face, hair and costume you must exactly match. The character is Luna: Oblivion (露娜·终焉) Graffiti Code in an anime music video. Slim, aloof, commanding, delicate face, narrowed crimson ruby eyes, straight white bangs, two long snow-white high ponytails with thin acid yellow streaks, black cap with circular splattered neon yellow smiley, black lime headphones with pointy fins, black buckle choker, chartreuse sports top with straps, oversized deep indigo off-shoulder jacket with graffiti patches, fitted black shorts, one black and one white cyborg legging, chunky dark boots, right hand black fingerless glove left hand bare. Sharp premium 2D theatrical anime, clean cel ink contours and dramatic large angular shadows, cyan and purple rim light, acid-yellow accents. Preserve all details and proportions from image 2. NO text, UI, watermarks, letters, no numbers. Calm cold power. Create an actual ANIMATION SPRITE SHEET using four original successive poses in a single square atlas split at the midpoint horizontally and vertically into a precise 2x2 grid with TRANSPARENT background. Four separate, equally sized FULL BODY illustrations from cap through boots, centered in each cell. Clean cutout, fully separated cels, each fits 90% of its quadrant. SAME camera, size, feet near bottom of every cell. An airborne telekinetic commanding gesture looking and casting towards the RIGHT. Not skating. Always facing to the RIGHT (->) in a strong 3/4 silhouette, hovering upright with pointed toes, ENTIRE twin ponytails stream LEFT, keep head visible in each. Action arc: TOP LEFT 1: she floats gracefully, head lowered facing right and both hands open lowered beside her, her boot tips pointed down. TOP RIGHT 2: draws her right gloved hand back past her shoulder like a dancer, elbow out, other hand across her chest, knees drawn up a bit. BOTTOM LEFT 3: whips her torso, snaps the arm forward to RIGHT, hand at shoulder height, fingers splayed toward right. BOTTOM RIGHT 4: powerful followthrough, she leans forward slightly, the gloved arm extended fully forward to right with fingers pointing out, opposite arm stretched back, knees softly bent gracefully in air, hair flying around. Very clear readable intent in movement, elegant correct anatomy, no overlapping cels. No weapons, no moons or wheels floating, no effects, no shadows, nothing except girl 4 times in 4 phases. Transparent alpha.
+```
+
+## [召回月轮](assets/snap.png)
+
+输入参考为用户提供的结算截图及 [hero.png](assets/hero.png)。
+
+```text
+Use case: illustration-story. Reference 1 = user's screenshot, 2 = approved keyframe from this exact movie for style & character. Draw a new film frame matching this costume EXACTLY. Luna: Oblivion (露娜·终焉) Graffiti Code. Same delicate face, aloof, sharp red eyes, straight white bangs, two long high silver-white ponytails with thin acid lime streaks, black baseball cap with lime paint smiley, lime fin-shaped headphones, black buckle choker, bright lime sporty top, oversized deep indigo graffiti bomber, black shorts, mismatched white and black cyborg legwear, chunky dark boots, one black fingerless glove, other hand bare. High end Japanese anime MV style sharp angular inkwork, flawless cel shading, turquoise purple and citron rim lights on nighttime shadows. No letters, text, score, UI, borders. A NEW dramatic 16:9 landscape anime cut-in frame. Dynamic cinematic CLOSE-UP from slightly above her. The girl is pivoting and sweeping her gloved hand horizontally past the camera to HER RIGHT (towards FRAME LEFT) making a slicing gesture through the air to command her invisible forces. Correct foreshortening, one hand. Her CAP and FACE with sharp crimson eyes are the FOCAL POINT at x 63%, y 43% and her beautiful silver ponytails whip across the frame towards the right in the strong wind. Tight determined gaze at screen left. The dramatic perspective of her stylish sleeve and naturally posed gloved hand is at lower LEFT; in the left foreground a single sizzling streak of pure chartreuse energy slicing in a straight diagonal, lower left to upper right under her eyes, following her fingertips. Background disintegrates into deep purple speed lines and inky black abstract splatters. Bold anime action sakuga drawing, beautiful precise controlled features, impactful composition, no other characters nor writing. Full bleed wide landscape.
+```
+
+## [双臂交叉](assets/finisher.png)
+
+输入参考为用户提供的结算截图及 [hero.png](assets/hero.png)。
+
+```text
+Use case: illustration-story. Reference 1 = user's screenshot, 2 = approved keyframe from this exact movie for style & character. Draw a new film frame matching this costume EXACTLY. Luna: Oblivion (露娜·终焉) Graffiti Code. Same delicate face, aloof, sharp red eyes, straight white bangs, two long high silver-white ponytails with thin acid lime streaks, black baseball cap with lime paint smiley, lime fin-shaped headphones, black buckle choker, bright lime sporty top, oversized deep indigo graffiti bomber, black shorts, mismatched white and black cyborg legwear, chunky dark boots, one black fingerless glove, other hand bare. High end Japanese anime MV style sharp angular inkwork, flawless cel shading, turquoise purple and citron rim lights on nighttime shadows. No letters, text, score, UI, borders. THE FINISHER, an impressive forceful two-arm flourish controlling the moons. Single standalone transparent cel of the whole girl suspended vertically facing forward in midair, hovering with chin lowered and piercing gaze down at the viewer. Dramatic low angle and graphic foreshortening. She is snapping her forearms across each other in a perfect X motion in front of her chest, wrists crossed with both hands open, sharp precise fingers pointing upwards, arms make an X just BELOW her chin. Legs held straight, pointed feet with one bent knee slightly in front of the other. Both long twin tails thrown high into the air fanning out to either side, sleeves and jacket billowing upwards, as she floats. Perfect powerful symmetrical composition, extremely attractive heroic cel shading, dynamic gravity-defying follow-through, icy rim light and purple shadows. Make the girl's entire silhouette fit including edges of hair and boots. TRANSPARENT background. No floating crescents, effects, objects, shadows, nothing but one full body figurative subject in the center. Square composition.
+```
+
+## [张臂释放](assets/release.png)
+
+输入参考为[finisher.png](assets/finisher.png)。
+
+```text
+Use case: identity-preserve. Attached is an approved hand-drawn anime cel of the same character now to be animated on a held camera. Create the NEXT cel of this exact moment of that animation, 1:1 aspect ratio with transparent background, same lighting, framing, size, character and precisely same pose of head, legs, boots and outfit as the reference. Change BOTH arms from her crossed gesture to their fully unfurled final casting gesture: she has just thrown both arms horizontally wide apart in a perfectly symmetrical open wingspan, gesturing near shoulder height, open hands with graceful splayed fingers, one hand has a dark fingerless glove, the other is bare. Forearms angle slightly down. Her big jacket sleeves flow back. Her chin lifts a little, strong cold gaze straight forward. Hair trails a little LOWER behind the arms. Capture the power of her opening both arms, elegant and strong. Everything else stays EXACTLY the same, same posture, boots together, X straps at neck. Make sure all fingers and hands fit the canvas without being cut off. Single complete figure, same scale 1254x1254, full height. Transparent PNG cutout only, no extras, no shadows, no text, no effects, no props.
+```
+
+## [红色核心](assets/core.png)
+
+输入参考为[drone.png](assets/drone.png)。
+
+```text
+Use case: illustration-story. Image 1 is a small abstract anime drone. This is an asset for the same music video. Create ONE monumental surreal, completely NON HUMANOID cosmic entity: the giant final form of that digital virus. STRAIGHT ON VIEW. A beautiful radially symmetric, ominous floating eclipse. Perfect circular suspended inky black energy sphere with a very large glowing hot ruby red ring exactly at center and brilliant red diamond eye in center. A huge complex broken halo of interlocking angular black geometric obsidian shards with bone-white ceramics, glowing red circuitry, like a jagged imperial crown starburst surrounds this large sphere in distinctive pointed angular spires. Sharp graphic theatrical 2D animation, cerulean rim lighting, deep black and white, void violet shadows, thin luminous red graphic slits, super defined silhouette, highly readable from distance. No people, no creatures or faces, no limbs, no guns, no text, no background, no loose particles, no ground shadow. Sole subject perfectly centered in a SQUARE transparent texture, the red energy core center at x50 y50, the whole object fits with a 3% margin.
+```
