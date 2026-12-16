@@ -17,6 +17,14 @@
 
 默认渲染会在 `output/` 中生成两种码率的完整版，以及立体声混音 `Orbital_Ink_Battle_NoHits.wav`。
 
+## 衍生视觉设计 · 终焉月蚀
+
+[![终焉月蚀主标志与 LUNA 字标](design/eclipse/eclipse-cover.webp)](design/eclipse/)
+
+以断开的月环和四芒星构成主标志，用深空黑、月白和少量猩红延续露娜·终焉的月轮意象。由我提出设计需求并选定黑红版本，Codex 6.3 Astra 在 Figma 中搭建标志组件与视觉规范。
+
+[查看完整视觉规范与应用示例](design/eclipse/)
+
 ## 初版 v1.0.0 和共用素材
 
 - [高码率成片（100 MB）](https://github.com/tangzihao1990/Luna-Graffiti-PV/releases/download/v1.0.0/Luna_Graffiti_Code.mp4) 和 [分享版（24 MB）](https://github.com/tangzihao1990/Luna-Graffiti-PV/releases/download/v1.0.0/Luna_Graffiti_Code_Share.mp4) 均为 1080p。分享版单独渲染并限制峰值码率。
